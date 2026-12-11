@@ -1,0 +1,17 @@
+{
+  "no": "07",
+  "group": "b",
+  "title": "圆点公转",
+  "desc": [
+    "卫星点沿轨道加速两周",
+    "离心光晕在末端收束"
+  ],
+  "states": [
+    "停泊",
+    "公转"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "转",
+  "icon": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"4\" r=\"1.9\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-07"
+}

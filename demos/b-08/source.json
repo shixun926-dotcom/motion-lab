@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e08\"><i></i><i></i><i></i><i></i></div>",
+  "css": ".ml-b08 .e08{width:112px;height:112px;display:grid;grid-template-columns:1fr 1fr;gap:7px}\n.ml-b08 .e08 i{border-radius:7px;background:#f2f2f2;transition:transform .5s var(--spring)}\n.ml-b08 .e08.go i{animation:ml-b08-s08 .82s var(--spring)}\n.ml-b08 .e08.go i:nth-child(2){animation-delay:.07s}\n.ml-b08 .e08.go i:nth-child(3){animation-delay:.14s}\n.ml-b08 .e08.go i:nth-child(4){animation-delay:.21s}\n@keyframes ml-b08-s08{}",
+  "js": "mount(root, ui){\r\n    const play = () => { root.classList.remove('go'); void root.offsetWidth; root.classList.add('go'); ui.set(1); };\r\n    root.addEventListener('click', play);\r\n    root.__state = i => { root.classList.remove('go'); ui.set(i); if(i) setTimeout(play, 0); };\r\n  }"
+}

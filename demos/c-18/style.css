@@ -1,0 +1,16 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c18 .c18{width:150px;height:160px;display:grid;place-items:center;perspective:600px}
+.ml-c18 .c18 .cal{position:relative;width:86px;height:104px;border-radius:10px;background:#1d1d1d;border:1px solid rgba(255,255,255,.12);
+  display:grid;justify-items:center;padding-top:12px;cursor:pointer;overflow:hidden}
+.ml-c18 .c18 .mo{font-size:9px;color:#8c8c8c;letter-spacing:.14em}
+.ml-c18 .c18 .leaf{position:absolute;left:0;right:0;top:32px;bottom:0;display:grid;place-items:center;background:#1d1d1d;
+  transform-origin:top center;backface-visibility:hidden}
+.ml-c18 .c18 .d{font:500 34px/1 var(--mono);color:#fbfbfb;letter-spacing:-.02em}
+.ml-c18 .c18 .cal::after{content:"";position:absolute;left:0;right:0;top:30px;height:1px;background:rgba(255,255,255,.14)}

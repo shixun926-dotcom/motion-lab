@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>15 · 面容识别 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a15" data-demo-root>
+<div class="demo d15"><div class="face">
+    <svg class="f" viewBox="0 0 48 48"><path d="M8 16V10a2 2 0 0 1 2-2h6M32 8h6a2 2 0 0 1 2 2v6M40 32v6a2 2 0 0 1-2 2h-6M16 40H10a2 2 0 0 1-2-2v-6"/><path d="M18 21v3M30 21v3M18 30a6 6 0 0 0 12 0"/></svg>
+    <span class="sweep"></span>
+    <span class="ok"><svg viewBox="0 0 40 40"><path d="M9 21.5 17 29.5 31 11"/></svg></span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

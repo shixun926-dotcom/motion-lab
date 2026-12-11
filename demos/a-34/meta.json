@@ -1,0 +1,17 @@
+{
+  "no": "34",
+  "group": "a",
+  "title": "拖动排序",
+  "desc": [
+    "行抬起并带投影",
+    "越过一行后落位"
+  ],
+  "states": [
+    "原顺序",
+    "已重排"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "序",
+  "icon": "<circle cx=\"6\" cy=\"7.6\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"6\" cy=\"12\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"6\" cy=\"16.4\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M9 7.6h10M9 12h8M9 16.4h10\"/>",
+  "dir": "a-34"
+}

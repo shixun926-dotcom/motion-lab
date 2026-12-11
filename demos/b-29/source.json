@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e29\"><div class=\"mn\"><i></i><i></i><i></i></div></div>",
+  "css": ".ml-b29 .e29{width:96px;height:96px;display:grid;place-items:center}\n.ml-b29 .e29 .mn{position:relative;width:70px;height:70px;border-radius:18px;background:#262626;border:1px solid rgba(255,255,255,.12);cursor:pointer;transition:background .4s}\n.ml-b29 .e29 .mn i{position:absolute;left:22px;width:26px;height:1.6px;border-radius:2px;background:#f0f0f0;transition:.45s var(--spring)}\n.ml-b29 .e29 .mn i:nth-child(1){top:26px}\n.ml-b29 .e29 .mn i:nth-child(2){top:34px}\n.ml-b29 .e29 .mn i:nth-child(3){top:42px}\n.ml-b29 .e29.go .mn i:nth-child(1){transform:translateY(8px) rotate(45deg)}\n.ml-b29 .e29.go .mn i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}\n.ml-b29 .e29.go .mn i:nth-child(2){opacity:0;transform:scaleX(.3)}",
+  "js": "mount(root, ui){\r\n    const set = i => { root.classList.toggle('go', !!i); ui.set(i); };\r\n    root.querySelector('.mn').addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

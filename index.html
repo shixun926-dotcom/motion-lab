@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>motion-lab · 108 组 UI 交互动效</title>
+<meta name="description" content="108 组原生 HTML/CSS/JS 交互动效：基础交互、材质手感、系统控件。逐组可交互预览，附带完整源码。" />
+<link rel="stylesheet" href="src/app.css" />
+<link rel="stylesheet" href="src/panel.css" />
+</head>
+<body>
+
+<section class="view on" id="v-gallery">
+  <div class="gw">
+    <div class="ghead">
+      <div class="gbrand">motion lab
+        <small>108 MOTION STUDIES / 三组</small>
+      </div>
+      <div class="gmeta"><b id="gcount">36</b> / 36 已激活
+        <span id="gset">基础交互 · 点击卡片进入标注台</span>
+      </div>
+    </div>
+    <div class="tabs" id="tabs">
+      <button type="button" data-s="a" aria-selected="true"><i>01</i><b>基础交互</b><em>36</em></button>
+      <button type="button" data-s="b" aria-selected="false"><i>02</i><b>材质手感</b><em>36</em></button>
+      <button type="button" data-s="c" aria-selected="false"><i>03</i><b>系统控件</b><em>36</em></button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="gfoot">
+      <span>每一格点击后均有动效 · 详情页可查看源码</span>
+      <span id="gfoot-r">原生 HTML / CSS / JS · 零依赖</span>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-detail">
+  <a class="back" href="#" id="backHome">← 画廊</a>
+  <div class="dw">
+    <div class="stage">
+      <div class="brk tl"></div><div class="brk tr"></div><div class="brk bl"></div><div class="brk br"></div>
+      <div class="col l">
+        <div class="brand">motion lab</div>
+        <div class="brand-sub">108 MOTION STUDIES</div>
+        <div class="ghost" id="dGhost">开</div>
+        <div class="hero">
+          <div class="measure">
+            <div class="frame"></div>
+            <div class="wline"></div>
+            <div class="wlab">宽 <b id="mW">97.0</b></div>
+            <div class="hline"></div>
+            <div class="hlab">高 <b id="mH">38.0</b></div>
+            <div class="canvas" id="mount"></div>
+          </div>
+        </div>
+        <div class="foot" id="dNo">01 / 36</div>
+      </div>
+      <div class="col r">
+        <div class="rmeta">
+          <div class="l1"><span id="dSec">第 1 小节</span><span class="beats" id="beats"><i></i><i></i><i></i><i></i></span></div>
+          <div class="l2">每分钟 140.8 拍</div>
+        </div>
+        <div class="spec">
+          <h2 id="dTitle">关注按钮</h2>
+          <ul id="dDesc"></ul>
+          <div class="livew">
+            <div class="lbl">实时尺寸</div>
+            <div class="val"><span id="wVal">97.0</span><em>px</em></div>
+            <div class="val2">× 高 <b id="hVal">38.0</b> px</div>
+            <div class="rule"></div>
+            <div class="cx">状态 <b id="dState">待机</b></div>
+          </div>
+          <div class="seg" id="seg"></div>
+          <div class="actions">
+            <button type="button" class="act-btn" id="openSrc">查看源码</button>
+            <a class="act-btn quiet" id="openSingle" href="#" target="_blank" rel="noopener">单独打开 ↗</a>
+          </div>
+        </div>
+        <div class="foot" id="dAct">第一幕 · 形</div>
+      </div>
+    </div>
+  </div>
+  <div class="hint">点击画面中的元件体验动效 · ← → 切换 · ESC 返回</div>
+  <div class="nav">
+    <span id="navLab">01 / 36</span>
+    <a href="#" id="navPrev" title="上一个">←</a>
+    <a href="#" id="navNext" title="下一个">→</a>
+  </div>
+</section>
+
+<div class="src-drawer" id="srcDrawer" aria-hidden="true">
+  <div class="sd-head">
+    <div class="sd-tabs" id="sdTabs">
+      <button type="button" data-t="html" aria-selected="true">index.html</button>
+      <button type="button" data-t="css" aria-selected="false">style.css</button>
+      <button type="button" data-t="js" aria-selected="false">index.mjs</button>
+    </div>
+    <span class="sd-scope" id="sdScope">作用域 .ml-a01</span>
+    <span class="sd-gap"></span>
+    <a class="sd-link" id="sdRepo" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+    <button type="button" class="sd-copy" id="sdCopy">复制</button>
+    <button type="button" class="sd-close" id="sdClose" title="关闭">✕</button>
+  </div>
+  <div class="sd-body"><pre id="sdCode"></pre></div>
+</div>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

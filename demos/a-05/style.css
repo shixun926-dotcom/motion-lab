@@ -1,0 +1,24 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a05 .d05 .screen{position:relative; width:222px; height:158px; border-radius:14px; border:1px solid rgba(255,255,255,.16);
+    background:linear-gradient(180deg,#191919,#121212); overflow:hidden; cursor:pointer; padding:16px 18px}
+.ml-a05 .d05 .bgrow{height:8px; border-radius:4px; background:rgba(255,255,255,.09); margin-bottom:11px}
+.ml-a05 .d05 .scrim{position:absolute; inset:0; background:#000; opacity:0; transition:opacity .4s var(--ease)}
+.ml-a05 .d05 .screen.open .scrim{opacity:.5}
+.ml-a05 .d05 .sheet{position:absolute; left:0; right:0; bottom:0; height:98px; border-radius:12px 12px 0 0;
+    background:#202020; border-top:1px solid rgba(255,255,255,.16);
+    transform:translateY(102%); transition:transform .52s var(--spring); padding:10px 16px}
+.ml-a05 .d05 .screen.open .sheet{transform:none}
+.ml-a05 .d05 .grab{display:block; width:30px; height:3px; border-radius:2px; background:rgba(255,255,255,.3); margin:0 auto 14px}
+.ml-a05 .d05 .rw{height:7px; border-radius:4px; background:rgba(255,255,255,.18); margin-bottom:10px; width:70%;
+    opacity:0; transform:translateY(8px); transition:opacity .35s, transform .5s var(--spring)}
+.ml-a05 .d05 .rw.s{width:46%}
+.ml-a05 .d05 .screen.open .rw{opacity:1; transform:none}
+.ml-a05 .d05 .screen.open .rw:nth-of-type(2){transition-delay:.07s}
+.ml-a05 .d05 .screen.open .rw:nth-of-type(3){transition-delay:.14s}

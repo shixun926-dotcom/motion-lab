@@ -1,0 +1,12 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b19 .e19{width:200px;height:96px}
+.ml-b19 .e19 svg{width:100%;height:100%;overflow:visible}
+.ml-b19 .e19 path{fill:none;stroke:#f2f2f2;stroke-width:1.4;stroke-linecap:round}
+.ml-b19 .e19 circle{fill:#f2f2f2}

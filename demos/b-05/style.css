@@ -1,0 +1,13 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b05 .e05{width:152px;height:152px;display:grid;place-items:center}
+.ml-b05 .e05 .wl{position:relative;width:132px;height:132px;border-radius:50%;background:#f4f4f4;overflow:hidden;box-shadow:0 18px 34px -26px #000}
+.ml-b05 .e05 .water{position:absolute;left:-32%;right:-32%;top:104%;height:128%;border-radius:44% 48% 0 0;background:#0a0a0a;transition:top 1.2s var(--ease)}
+.ml-b05 .e05.go .water{top:20%}
+.ml-b05 .e05 .num{position:absolute;inset:0;display:grid;place-items:center;z-index:2;font:600 30px/1 var(--sans);letter-spacing:-.02em;color:#fff;mix-blend-mode:difference;font-variant-numeric:tabular-nums}

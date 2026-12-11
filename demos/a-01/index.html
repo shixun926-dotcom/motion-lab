@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>01 · 关注按钮 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a01" data-demo-root>
+<div class="demo d01">
+    <button class="follow" aria-pressed="false" type="button">
+      <span class="ripple"></span>
+      <span class="glyph">
+        <svg class="pls" viewBox="0 0 12 12"><path d="M6 2v8M2 6h8"/></svg>
+        <svg class="ick" viewBox="0 0 12 12"><path d="M1.8 6.5 4.6 9.2 10.2 2.9"/></svg>
+      </span>
+      <span class="cap"><span class="off">关注</span><span class="on">已关注</span></span>
+    </button>
+  </div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>05 · 分段圆环 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c05" data-demo-root>
+<div class="demo c05"><div class="ring05">
+    <svg viewBox="0 0 96 96">
+      <circle class="seg" cx="48" cy="48" r="42" fill="none"/>
+      <circle class="prog" cx="48" cy="48" r="42" fill="none" transform="rotate(-90 48 48)"/>
+    </svg>
+    <span class="pc">8%</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

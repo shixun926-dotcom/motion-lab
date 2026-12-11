@@ -1,0 +1,21 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a02 .d02 .cradle{width:214px; cursor:pointer; padding-top:6px}
+.ml-a02 .d02 .bar{height:1px; background:rgba(255,255,255,.24); margin:0 6px}
+.ml-a02 .d02 .row{display:flex; justify-content:space-between; padding:0 12px; height:126px}
+.ml-a02 .d02 .pen{width:22px; position:relative; transform-origin:50% 0}
+.ml-a02 .d02 .str{position:absolute; left:50%; top:0; width:1px; height:64px; background:rgba(255,255,255,.32)}
+.ml-a02 .d02 .ball{position:absolute; left:50%; top:58px; width:17px; height:17px; margin-left:-8.5px; border-radius:50%;
+    background:radial-gradient(circle at 34% 28%, #fff, #d4d4d4 52%, #8d8d8d); box-shadow:0 8px 14px -8px #000}
+.ml-a02 .d02 .row.go .pen{animation:ml-a02-pen02 1.05s cubic-bezier(.42,0,.58,1)}
+.ml-a02 .d02 .row.go .pen:nth-child(2){animation-delay:.1s}
+.ml-a02 .d02 .row.go .pen:nth-child(3){animation-delay:.2s}
+.ml-a02 .d02 .row.go .pen:nth-child(4){animation-delay:.3s}
+.ml-a02 .d02 .row.go .pen:nth-child(5){animation-delay:.4s}
+@keyframes ml-a02-pen02{}

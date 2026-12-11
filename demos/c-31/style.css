@@ -1,0 +1,16 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c31 .c31{width:206px;height:140px;display:grid;place-items:center}
+.ml-c31 .c31 .dc{position:relative;display:inline-flex;align-items:center;cursor:pointer}
+.ml-c31 .c31 .tx{font-size:30px;font-weight:600;letter-spacing:.06em;color:#fbfbfb;font-variant-numeric:tabular-nums;
+  transition:opacity .2s,filter .3s}
+.ml-c31 .c31.go .tx{filter:blur(.4px)}
+.ml-c31 .c31 .cr{width:2px;height:28px;margin-left:4px;background:#f4f4f4;opacity:0}
+.ml-c31 .c31.go .cr{opacity:1;animation:ml-c31-cr31 .5s steps(1) infinite}
+@keyframes ml-c31-cr31{}

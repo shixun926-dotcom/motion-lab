@@ -1,0 +1,17 @@
+{
+  "no": "14",
+  "group": "a",
+  "title": "单选跳跳",
+  "desc": [
+    "选中项向上弹一次",
+    "光环扩散后收束"
+  ],
+  "states": [
+    "未选",
+    "已选择"
+  ],
+  "act": "第二幕 · 动",
+  "ghost": "选",
+  "icon": "<circle cx=\"6\" cy=\"12\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\" opacity=\".55\"/><circle cx=\"18\" cy=\"12\" r=\"2.6\" opacity=\".55\"/>",
+  "dir": "a-14"
+}

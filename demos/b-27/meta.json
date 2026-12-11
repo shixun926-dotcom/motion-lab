@@ -1,0 +1,17 @@
+{
+  "no": "27",
+  "group": "b",
+  "title": "果冻按钮",
+  "desc": [
+    "按压瞬间横向胀开纵向压扁",
+    "回弹时轮廓来回摆动"
+  ],
+  "states": [
+    "静止",
+    "按压"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "冻",
+  "icon": "<rect x=\"5\" y=\"7\" width=\"14\" height=\"11\" rx=\"5\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-27"
+}

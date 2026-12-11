@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>36 · 纸飞机 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-b36" data-demo-root>
+<div class="demo e36"><div class="pl">
+    <span class="tx">发送</span>
+    <svg viewBox="0 0 18 18"><path d="M2 9.1 15.8 3.4l-3 11.2-3.5-3.4-2.4 2.4-.4-4.4z"/></svg>
+    <span class="ck"><svg viewBox="0 0 12 12"><path d="M2 6.4 4.6 9 10 3.2"/></svg>已发送</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>22 · 同步 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a22" data-demo-root>
+<div class="demo d22"><div class="sync">
+    <svg class="ic" viewBox="0 0 48 48"><path d="M38 24a14 14 0 0 1-23.2 10.4"/><path d="M10 24A14 14 0 0 1 33.2 13.6"/><path d="M34.8 8.4v6h-6"/><path d="M13.2 39.6v-6h6"/></svg>
+    <span class="tx">同步中…</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

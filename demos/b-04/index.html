@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>04 · 数据标签页 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-b04" data-demo-root>
+<div class="demo e04">
+    <div class="tabs">
+      <button type="button" aria-selected="true">D</button>
+      <button type="button" aria-selected="false">W</button>
+      <button type="button" aria-selected="false">M</button>
+      <button type="button" aria-selected="false">Y</button>
+    </div>
+    <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "no": "28",
+  "group": "a",
+  "title": "新消息提示",
+  "desc": [
+    "卡片向上顶出一层",
+    "角标计数逐条递减"
+  ],
+  "states": [
+    "3 条",
+    "1 条"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "消",
+  "icon": "<rect x=\"4\" y=\"4.4\" width=\"12.6\" height=\"6.4\" rx=\"1.6\"/><rect x=\"4\" y=\"13.2\" width=\"9.4\" height=\"6.4\" rx=\"1.6\" opacity=\".55\"/><circle cx=\"17.6\" cy=\"16.4\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/>",
+  "dir": "a-28"
+}

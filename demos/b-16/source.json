@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e16\"><div class=\"pn\"><span></span><span></span><span></span></div></div>",
+  "css": ".ml-b16 .e16{width:160px;height:120px;display:grid;place-items:center}\n.ml-b16 .e16 .pn{position:relative;width:150px;height:110px;border-radius:14px;background:linear-gradient(180deg,#232323,#171717);border:1px solid rgba(255,255,255,.1);display:grid;place-items:center;overflow:hidden;cursor:pointer}\n.ml-b16 .e16 .pn span{position:absolute;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.42);opacity:0}\n.ml-b16 .e16.go .pn span{animation:ml-b16-rip16 1.15s var(--ease) forwards}\n.ml-b16 .e16.go .pn span:nth-child(2){animation-delay:.1s}\n.ml-b16 .e16.go .pn span:nth-child(3){animation-delay:.2s}\n@keyframes ml-b16-rip16{}",
+  "js": "mount(root, ui){\r\n    const play = () => {\r\n      root.classList.remove('go'); void root.offsetWidth; root.classList.add('go');\r\n      ui.set(1); setTimeout(() => ui.set(0), 1400);\r\n    };\r\n    root.querySelector('.pn').addEventListener('click', play);\r\n    root.__state = i => { root.classList.remove('go'); if(i) setTimeout(play, 0); else ui.set(0); };\r\n  }"
+}

@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e17\"><div class=\"bk\"><svg viewBox=\"0 0 24 24\"><path d=\"M7.4 4.6h9.2v14.4l-4.6-3.6-4.6 3.6z\"/></svg></div></div>",
+  "css": ".ml-b17 .e17{width:110px;height:110px;display:grid;place-items:center}\n.ml-b17 .e17 .bk{width:86px;height:86px;border-radius:20px;background:#242424;border:1px solid rgba(255,255,255,.1);display:grid;place-items:center;color:#dcdcdc;cursor:pointer;transition:transform .5s var(--spring), background .4s, box-shadow .4s}\n.ml-b17 .e17 .bk svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;transition:fill .38s, color .3s}\n.ml-b17 .e17.go .bk{transform:translateY(-5px);background:#2f2f2f;box-shadow:0 22px 34px -24px #000}\n.ml-b17 .e17.go .bk svg{fill:currentColor}",
+  "js": "mount(root, ui){\r\n    const set = i => { root.classList.toggle('go', !!i); ui.set(i); };\r\n    root.querySelector('.bk').addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

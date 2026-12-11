@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>25 · 拖入删除 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c25" data-demo-root>
+<div class="demo c25">
+    <div class="file"><b>D</b><i></i></div>
+    <div class="tr">
+      <svg viewBox="0 0 46 52">
+        <path class="lid" d="M8 13h30"/>
+        <path class="hnd" d="M18 13V8.6h10V13"/>
+        <path class="bod" d="M11 13.4l2.2 31h19.6l2.2-31"/>
+        <path class="gr" d="M18 21v16M23 21v16M28 21v16" style="opacity:.45"/>
+      </svg>
+    </div>
+    <span class="lbl">拖入以删除</span>
+  </div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

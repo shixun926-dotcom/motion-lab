@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>04 · 角标 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a04" data-demo-root>
+<div class="demo d04"><div class="bellwrap">
+    <span class="ring"></span>
+    <svg class="bell" viewBox="0 0 24 24"><path d="M12 3.6a4.8 4.8 0 0 1 4.8 4.8v3.2l1.5 2.4H5.7L7.2 11.6V8.4A4.8 4.8 0 0 1 12 3.6Z"/><path d="M10.4 17.4a1.75 1.75 0 0 0 3.2 0"/></svg>
+    <span class="badge">0</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

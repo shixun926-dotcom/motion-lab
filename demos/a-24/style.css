@@ -1,0 +1,22 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a24 .d24 .photo{position:relative; width:158px; height:104px; border-radius:10px; overflow:hidden; cursor:pointer;
+    background:
+      radial-gradient(90% 80% at 20% 15%, #5a5f6b, transparent 60%),
+      radial-gradient(70% 70% at 85% 80%, #3a3f47, transparent 62%),
+      linear-gradient(150deg,#2a2d33,#14161a);
+    filter:blur(9px) saturate(.6) brightness(.8); transform:scale(1.05);
+    transition:filter 1.1s var(--ease), transform 1.1s var(--ease)}
+.ml-a24 .d24 .photo::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.35)); opacity:1; transition:opacity .9s}
+.ml-a24 .d24 .photo.on{filter:none; transform:none}
+.ml-a24 .d24 .photo.on::after{opacity:.55}
+.ml-a24 .d24 .sheen{position:absolute; top:-40%; left:-60%; width:40%; height:180%; transform:rotate(18deg);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent); opacity:0}
+.ml-a24 .d24 .photo.on .sheen{animation:ml-a24-sheen24 1s var(--ease) .15s}
+@keyframes ml-a24-sheen24{}

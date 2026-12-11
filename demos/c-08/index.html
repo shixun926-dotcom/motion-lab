@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>08 · 通知堆叠 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c08" data-demo-root>
+<div class="demo c08"><div class="stk">
+    <div class="note n3">
+      <span class="ic"><svg viewBox="0 0 14 14"><path d="M3 11.2V7a4 4 0 0 1 8 0v4.2l1 1.2H2z"/></svg></span>
+      <span class="tx">周报待提交</span>
+    </div>
+    <div class="note n2">
+      <span class="ic"><svg viewBox="0 0 14 14"><rect x="2.6" y="3.4" width="8.8" height="7.2" rx="1.6"/><path d="M2.6 8.2 5.4 6l2.4 2 1.8-1.4"/></svg></span>
+      <span class="tx">设计稿已更新</span>
+    </div>
+    <div class="note n1">
+      <span class="ic"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.4"/><path d="M7 4.4v3.2l2 1.2"/></svg></span>
+      <span class="tx">下午三点开会</span>
+    </div>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

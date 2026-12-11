@@ -1,0 +1,17 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b29 .e29{width:96px;height:96px;display:grid;place-items:center}
+.ml-b29 .e29 .mn{position:relative;width:70px;height:70px;border-radius:18px;background:#262626;border:1px solid rgba(255,255,255,.12);cursor:pointer;transition:background .4s}
+.ml-b29 .e29 .mn i{position:absolute;left:22px;width:26px;height:1.6px;border-radius:2px;background:#f0f0f0;transition:.45s var(--spring)}
+.ml-b29 .e29 .mn i:nth-child(1){top:26px}
+.ml-b29 .e29 .mn i:nth-child(2){top:34px}
+.ml-b29 .e29 .mn i:nth-child(3){top:42px}
+.ml-b29 .e29.go .mn i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.ml-b29 .e29.go .mn i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.ml-b29 .e29.go .mn i:nth-child(2){opacity:0;transform:scaleX(.3)}

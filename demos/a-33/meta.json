@@ -1,0 +1,17 @@
+{
+  "no": "33",
+  "group": "a",
+  "title": "下一首",
+  "desc": [
+    "封面转一整圈",
+    "曲名上滑换新"
+  ],
+  "states": [
+    "播放中",
+    "已切换"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "首",
+  "icon": "<rect x=\"5.4\" y=\"5.4\" width=\"13.2\" height=\"13.2\" rx=\"2.6\"/><path d=\"M10.4 9.6v4.8l4-2.4-4-2.4Z\" fill=\"currentColor\" stroke=\"none\"/>",
+  "dir": "a-33"
+}

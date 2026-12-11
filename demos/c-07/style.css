@@ -1,0 +1,20 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c07 .c07{width:200px;height:130px;display:grid;place-items:center}
+.ml-c07 .c07 .sl{width:176px;padding:26px 4px 10px;cursor:pointer}
+.ml-c07 .c07 .rail{position:relative;height:3px;border-radius:2px;background:rgba(255,255,255,.14);transform:rotate(-9deg)}
+.ml-c07 .c07 .fill{position:absolute;left:0;top:0;height:3px;width:46%;border-radius:2px;background:#f2f2f2;transition:width .68s var(--spring)}
+.ml-c07 .c07 .kb{position:absolute;left:46%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fbfbfb;box-shadow:0 4px 12px -4px rgba(0,0,0,.9);
+  transition:left .68s var(--spring)}
+.ml-c07 .c07 .kb::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid rgba(255,255,255,.16);opacity:0;transition:opacity .3s}
+.ml-c07 .c07.go .kb::after{opacity:1}
+.ml-c07 .c07 .bub{position:absolute;left:50%;top:-30px;transform:translateX(-50%);padding:3px 6px;border-radius:5px;background:#efefef;color:#0b0b0b;
+  font:500 9px/1 var(--mono);letter-spacing:.02em;transition:background .3s}
+.ml-c07 .c07.go .fill{width:99%}
+.ml-c07 .c07.go .kb{left:calc(100% - 2px)}

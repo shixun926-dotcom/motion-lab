@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>20 · 拖放上传 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a20" data-demo-root>
+<div class="demo d20"><div class="drop">
+    <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 17V6.6M7.8 10.8 12 6.6l4.2 4.2"/></svg></span>
+    <span class="tx2">拖放或点击上传</span>
+    <div class="bar2"><i></i></div>
+    <span class="done"><svg viewBox="0 0 24 24"><path d="M5 12.6 10 17.6 19 7.6"/></svg></span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

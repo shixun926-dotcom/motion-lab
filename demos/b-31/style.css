@@ -1,0 +1,17 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b31 .e31{width:112px;height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px}
+.ml-b31 .e31 .bl{position:relative;width:64px;height:64px;border-radius:18px;background:#262626;border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;color:#ededed;cursor:pointer;transition:background .4s}
+.ml-b31 .e31 .bl svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ml-b31 .e31 .bd{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;border-radius:9px;background:#f4f4f4;color:#0a0a0a;font:600 9px/18px var(--mono);text-align:center;transition:transform .45s var(--spring), opacity .3s}
+.ml-b31 .e31.go .bl{animation:ml-b31-bell31 .9s var(--spring)}
+.ml-b31 .e31.go .bd{transform:scale(0);opacity:0}
+.ml-b31 .e31 .st{font:400 9.5px/1 var(--mono);letter-spacing:.1em;color:#6a6a6a;opacity:0;transition:opacity .4s .2s, color .4s}
+.ml-b31 .e31.go .st{opacity:1;color:#adadad}
+@keyframes ml-b31-bell31{}

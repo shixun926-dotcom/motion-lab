@@ -1,0 +1,19 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a09 .d09 .react{position:relative; display:flex; align-items:center; justify-content:center; height:110px; width:210px}
+.ml-a09 .d09 .pill{position:relative; display:inline-flex; align-items:center; gap:7px; height:36px; padding:0 15px; border-radius:18px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.04); color:#e6e6e6; font-size:12px; letter-spacing:.04em; cursor:pointer; transition:border-color .3s, background .3s}
+.ml-a09 .d09 .pill:hover{border-color:rgba(255,255,255,.4)}
+.ml-a09 .d09 .tray{position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(-50%) translateY(6px); display:flex; gap:6px; padding:6px; border-radius:22px; background:#1d1d1d; border:1px solid rgba(255,255,255,.14); opacity:0; pointer-events:none; transition:opacity .22s var(--ease), transform .42s var(--spring)}
+.ml-a09 .d09 .react.open .tray{opacity:1; pointer-events:auto; transform:translateX(-50%) translateY(0)}
+.ml-a09 .d09 .tray button{width:30px; height:30px; border-radius:50%; background:none; border:0; font-size:17px; cursor:pointer; line-height:1; transform:scale(.4) translateY(8px); opacity:0; transition:transform .4s var(--spring), opacity .3s}
+.ml-a09 .d09 .react.open .tray button{transform:none; opacity:1}
+.ml-a09 .d09 .react.open .tray button:nth-child(2){transition-delay:.05s}
+.ml-a09 .d09 .react.open .tray button:nth-child(3){transition-delay:.1s}
+.ml-a09 .d09 .tray button:hover{background:rgba(255,255,255,.09)}
+.ml-a09 .d09 .cnt{font:600 11px/1 var(--mono); color:#fff}

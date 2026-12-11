@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>15 · 信号扫描 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c15" data-demo-root>
+<div class="demo c15"><div class="wf">
+    <svg viewBox="0 0 60 48">
+      <path class="a3" d="M8 20a27 27 0 0 1 44 0"/>
+      <path class="a2" d="M15 28a17.6 17.6 0 0 1 30 0"/>
+      <path class="a1" d="M22 36a8.4 8.4 0 0 1 16 0"/>
+      <circle class="dot" cx="30" cy="42.5" r="2.6"/>
+    </svg>
+    <span class="lbl">正在搜索</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

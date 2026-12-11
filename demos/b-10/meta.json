@@ -1,0 +1,17 @@
+{
+  "no": "10",
+  "group": "b",
+  "title": "抛硬币",
+  "desc": [
+    "硬币沿纵轴翻转三周",
+    "落地后回弹并锁定结果"
+  ],
+  "states": [
+    "正面",
+    "反面"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "币",
+  "icon": "<ellipse cx=\"12\" cy=\"12\" rx=\"5\" ry=\"8\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-10"
+}

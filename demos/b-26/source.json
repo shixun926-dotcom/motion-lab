@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e26\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>",
+  "css": ".ml-b26 .e26{width:200px;height:106px;display:flex;align-items:flex-end;justify-content:center;gap:9px}\n.ml-b26 .e26 i{width:7px;height:64px;border-radius:3px;background:linear-gradient(180deg,#fff,#c9c9c9);transform-origin:50% 100%;cursor:pointer;transition:transform .52s cubic-bezier(.42,0,.58,1)}\n.ml-b26 .e26.go i{transform:rotate(64deg)}",
+  "js": "mount(root, ui){\r\n    const set = i => {\r\n      root.classList.toggle('go', !!i);\r\n      [...root.children].forEach((b, k) => b.style.transitionDelay = i ? (k * 60) + 'ms' : (7 - k) * 18 + 'ms');\r\n      ui.set(i);\r\n    };\r\n    root.addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

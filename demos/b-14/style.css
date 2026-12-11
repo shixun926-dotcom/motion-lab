@@ -1,0 +1,17 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b14 .e14{width:140px;height:140px;position:relative;display:grid;place-items:center}
+.ml-b14 .e14 .ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ml-b14 .e14 .bgc{fill:none;stroke:rgba(255,255,255,.12);stroke-width:6}
+.ml-b14 .e14 .fgc{fill:none;stroke:#f2f2f2;stroke-width:6;stroke-linecap:round;stroke-dasharray:339;stroke-dashoffset:339;transition:stroke-dashoffset 1.5s var(--ease)}
+.ml-b14 .e14 .mid{position:relative;display:grid;place-items:center;gap:7px;cursor:pointer}
+.ml-b14 .e14 .mid .ar{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.26);display:grid;place-items:center;color:#e6e6e6}
+.ml-b14 .e14 .mid .ar svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ml-b14 .e14 .mid .p{font:500 17px/1 var(--sans);color:#f2f2f2;font-variant-numeric:tabular-nums}
+.ml-b14 .e14 .mid .t{font:400 8.5px/1 var(--mono);letter-spacing:.14em;color:#757575}

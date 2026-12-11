@@ -1,0 +1,16 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c19 .c19{width:160px;height:160px;display:grid;place-items:center}
+.ml-c19 .c19 .star{position:relative;width:46px;height:46px;cursor:pointer}
+.ml-c19 .c19 .star svg{width:100%;height:100%;fill:none;stroke:#efefef;stroke-width:1.2;stroke-linejoin:round;
+  transition:fill .4s,stroke .4s,transform .8s var(--spring),filter .4s}
+.ml-c19 .c19.go .star svg{fill:#fbfbfb;stroke:#fbfbfb;transform:rotate(72deg) scale(1.1);filter:drop-shadow(0 0 12px rgba(255,255,255,.55))}
+.ml-c19 .c19 .sp{position:absolute;left:50%;top:50%;width:2px;height:2px;margin:-1px;border-radius:50%;background:#fff;opacity:0}
+.ml-c19 .c19.go .sp{animation:ml-c19-sp19 .7s var(--ease) forwards}
+@keyframes ml-c19-sp19{}

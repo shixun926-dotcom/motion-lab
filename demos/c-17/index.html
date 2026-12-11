@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>17 · 时钟扫动 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c17" data-demo-root>
+<div class="demo c17"><div class="clk">
+    <svg viewBox="0 0 80 80">
+      <circle class="face" cx="40" cy="40" r="33"/>
+      <path class="hand h1" d="M40 40V22"/>
+      <path class="hand h2" d="M40 40V13"/>
+      <circle class="pin" cx="40" cy="40" r="2.4"/>
+    </svg>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

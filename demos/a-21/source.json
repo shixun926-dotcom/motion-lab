@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo d21\"><div class=\"sw\"><span class=\"knob\"></span></div></div>",
+  "css": ".ml-a21 .d21 .sw{position:relative; width:56px; height:31px; border-radius:16px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.05); cursor:pointer; transition:background .4s var(--ease), border-color .4s}\n.ml-a21 .d21 .knob{position:absolute; top:3px; left:3px; width:23px; height:23px; border-radius:50%; background:#ededed; transition:transform .46s var(--spring), background .4s, width .18s}\n.ml-a21 .d21 .sw:active .knob{width:27px}\n.ml-a21 .d21 .sw.on{background:#ededed; border-color:#ededed}\n.ml-a21 .d21 .sw.on .knob{transform:translateX(25px); background:#111}",
+  "js": "mount(root, ui){\r\n    const sw = root.querySelector('.sw');\r\n    const set = i => { sw.classList.toggle('on', i === 1); ui.set(i); };\r\n    sw.addEventListener('click', () => set(sw.classList.contains('on') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>10 · 折叠面板 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c10" data-demo-root>
+<div class="demo c10"><div class="acc">
+    <div class="hd"><span>通用</span><svg viewBox="0 0 12 12"><path d="M3 4.4 6 7.4 9 4.4"/></svg></div>
+    <div class="bd"><div class="rw">隐私</div><div class="rw">显示</div><div class="rw">通知</div></div>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

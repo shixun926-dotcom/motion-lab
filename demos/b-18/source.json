@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e18\"><div class=\"tr\"><div class=\"kn\"></div></div></div>",
+  "css": ".ml-b18 .e18{width:200px;height:72px;display:grid;place-items:center}\n.ml-b18 .e18 .tr{position:relative;width:168px;height:44px;border-radius:22px;background:#f2f2f2;cursor:pointer;transition:width .58s var(--spring), background .45s;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}\n.ml-b18 .e18 .kn{position:absolute;right:4px;top:4px;width:36px;height:36px;border-radius:50%;background:#161616;transition:right .58s var(--spring), background .4s}\n.ml-b18 .e18.go .tr{width:188px;background:#e9e9e9}\n.ml-b18 .e18.go .kn{right:calc(100% - 40px)}",
+  "js": "mount(root, ui){\r\n    const set = i => { root.classList.toggle('go', !!i); ui.set(i); };\r\n    root.querySelector('.tr').addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

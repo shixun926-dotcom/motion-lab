@@ -1,0 +1,17 @@
+{
+  "no": "12",
+  "group": "a",
+  "title": "在线状态",
+  "desc": [
+    "状态点换色收缩",
+    "头像去色并降亮"
+  ],
+  "states": [
+    "在线",
+    "离开"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "在",
+  "icon": "<circle cx=\"11\" cy=\"11\" r=\"5.6\"/><circle cx=\"16.4\" cy=\"16.4\" r=\"2.7\" fill=\"currentColor\" stroke=\"none\"/>",
+  "dir": "a-12"
+}

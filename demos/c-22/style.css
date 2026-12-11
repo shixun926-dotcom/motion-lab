@@ -1,0 +1,15 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c22 .c22{width:200px;height:120px;display:grid;place-items:center}
+.ml-c22 .c22 .fw{width:158px;height:36px;border-radius:8px;background:#1b1b1b;border:1px solid rgba(255,255,255,.11);
+  display:flex;align-items:center;justify-content:space-between;padding:0 11px;cursor:pointer;transition:border-color .3s}
+.ml-c22 .c22 .pw{font:400 12.5px/1 var(--mono);color:#ededed;letter-spacing:.16em}
+.ml-c22 .c22.go .fw{border-color:rgba(255,255,255,.28)}
+.ml-c22 .c22 .eye{width:19px;height:19px;fill:none;stroke:#8b8b8b;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.ml-c22 .c22.go .eye{stroke:#ededed}

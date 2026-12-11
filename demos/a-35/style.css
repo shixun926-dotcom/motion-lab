@@ -1,0 +1,21 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a35 .d35 .loc{position:relative; width:110px; height:92px; display:grid; place-items:center; cursor:pointer}
+.ml-a35 .d35 .loc::before, .ml-a35 .d35 .loc::after{content:""; position:absolute; background:rgba(255,255,255,.1)}
+.ml-a35 .d35 .loc::before{left:50%; top:6px; bottom:6px; width:1px}
+.ml-a35 .d35 .loc::after{top:50%; left:8px; right:8px; height:1px}
+.ml-a35 .d35 .dot2{position:relative; width:11px; height:11px; border-radius:50%; background:#fff; box-shadow:0 0 0 4px rgba(255,255,255,.14)}
+.ml-a35 .d35 .r1, .ml-a35 .d35 .r2{position:absolute; width:34px; height:34px; border-radius:50%; border:1px solid rgba(255,255,255,.5); opacity:0}
+.ml-a35 .d35 .loc.go .r1{animation:ml-a35-rad35 1.05s var(--ease)}
+.ml-a35 .d35 .loc.go .r2{animation:ml-a35-rad35 1.05s var(--ease) .28s}
+.ml-a35 .d35 .loc.go .dot2{animation:ml-a35-bob35 .6s var(--spring)}
+@keyframes ml-a35-rad35{}
+@keyframes ml-a35-bob35{}
+.ml-a35 .d35 .lab{position:absolute; bottom:-4px; font-size:9px; color:#6f6f6f; letter-spacing:.1em; transition:color .3s}
+.ml-a35 .d35 .loc.on .lab{color:#cfcfcf}

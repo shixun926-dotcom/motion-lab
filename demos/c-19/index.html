@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>19 · 鼠标闪耀 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c19" data-demo-root>
+<div class="demo c19"><div class="star">
+    <svg viewBox="0 0 24 24"><path d="M12 3.4l2.5 5.6 6.1.7-4.6 4.2 1.3 6-5.3-3-5.3 3 1.3-6-4.6-4.2 6.1-.7z"/></svg>
+    <i class="sp" style="--x:0;--y:-34px"></i><i class="sp" style="--x:29px;--y:-17px"></i>
+    <i class="sp" style="--x:29px;--y:17px"></i><i class="sp" style="--x:0;--y:34px"></i>
+    <i class="sp" style="--x:-29px;--y:17px"></i><i class="sp" style="--x:-29px;--y:-17px"></i>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

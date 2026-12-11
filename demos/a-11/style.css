@@ -1,0 +1,21 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a11 .d11 .field{width:188px; cursor:pointer}
+.ml-a11 .d11 .box{height:38px; border-bottom:1px solid rgba(255,255,255,.22); display:flex; align-items:center; font:400 13px/1 var(--mono); color:#efefef; letter-spacing:.02em; position:relative; transition:border-color .3s}
+.ml-a11 .d11 .msg{margin-top:9px; font-size:10.5px; color:#7a7a7a; letter-spacing:.05em; height:1em; transition:color .3s}
+.ml-a11 .d11 .box.err{border-color:#ff6b5e; animation:ml-a11-shake11 .44s}
+.ml-a11 .d11 .box.ok{border-color:#7de2a5}
+.ml-a11 .d11 .msg.err{color:#ff6b5e}
+.ml-a11 .d11 .msg.ok{color:#7de2a5}
+.ml-a11 .d11 .caret{width:1px; height:16px; background:#fff; margin-left:1px; opacity:0; animation:ml-a11-caret11 1s steps(1) infinite}
+.ml-a11 .d11 .field.typing .caret{opacity:1}
+.ml-a11 .d11 .tick{position:absolute; right:0; width:16px; height:16px; stroke:#7de2a5; fill:none; stroke-width:1.8; stroke-dasharray:20; stroke-dashoffset:20; transition:stroke-dashoffset .4s var(--ease) .05s}
+.ml-a11 .d11 .box.ok .tick{stroke-dashoffset:0}
+@keyframes ml-a11-shake11{}
+@keyframes ml-a11-caret11{}

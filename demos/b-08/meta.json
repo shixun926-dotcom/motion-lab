@@ -1,0 +1,17 @@
+{
+  "no": "08",
+  "group": "b",
+  "title": "方块缩放",
+  "desc": [
+    "四格依次收缩再弹回",
+    "节奏沿对角方向传递"
+  ],
+  "states": [
+    "静止",
+    "呼吸"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "方",
+  "icon": "<rect x=\"4\" y=\"4\" width=\"6.6\" height=\"6.6\" rx=\"1.6\" style=\"fill:currentColor;stroke:none\"/><rect x=\"13.4\" y=\"4\" width=\"6.6\" height=\"6.6\" rx=\"1.6\" style=\"fill:currentColor;stroke:none\"/><rect x=\"4\" y=\"13.4\" width=\"6.6\" height=\"6.6\" rx=\"1.6\" style=\"fill:currentColor;stroke:none\"/><rect x=\"13.4\" y=\"13.4\" width=\"6.6\" height=\"6.6\" rx=\"1.6\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-08"
+}

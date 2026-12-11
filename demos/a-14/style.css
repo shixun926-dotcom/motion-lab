@@ -1,0 +1,16 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a14 .d14 .opts{display:flex; gap:18px; cursor:pointer}
+.ml-a14 .d14 .opt{display:grid; place-items:center; gap:10px; width:42px; padding:4px 0}
+.ml-a14 .d14 .opt i{width:17px; height:17px; border-radius:50%; border:1px solid rgba(255,255,255,.26); transition:background .35s var(--ease), border-color .35s, box-shadow .45s}
+.ml-a14 .d14 .opt span{font-size:9.5px; color:#6f6f6f; letter-spacing:.12em; transition:color .3s}
+.ml-a14 .d14 .opt.on i{background:#f4f4f4; border-color:#f4f4f4; box-shadow:0 0 0 5px rgba(255,255,255,.09)}
+.ml-a14 .d14 .opt.on span{color:#e8e8e8}
+.ml-a14 .d14 .opt.jump{animation:ml-a14-jump14 .52s var(--spring)}
+@keyframes ml-a14-jump14{}

@@ -1,0 +1,17 @@
+{
+  "no": "20",
+  "group": "c",
+  "title": "日夜切换",
+  "desc": [
+    "旋钮以挤压形变滑到另一端",
+    "轨道底色在日夜两套间过渡"
+  ],
+  "states": [
+    "夜间",
+    "日间"
+  ],
+  "act": "第三幕 · 系统",
+  "ghost": "夜",
+  "icon": "<rect x=\"2.6\" y=\"8\" width=\"18.8\" height=\"8\" rx=\"4\"/><circle cx=\"8\" cy=\"12\" r=\"2.6\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "c-20"
+}

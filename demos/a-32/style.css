@@ -1,0 +1,22 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a32 .d32 .app2{position:relative; display:flex; width:186px; height:116px; border-radius:10px; border:1px solid rgba(255,255,255,.13); background:#111; overflow:hidden; cursor:pointer}
+.ml-a32 .d32 .side{width:52px; border-right:1px solid rgba(255,255,255,.09); padding:12px 10px; transition:width .5s var(--spring), padding .5s; overflow:hidden}
+.ml-a32 .d32 .app2.fold .side{width:16px; padding:12px 5px}
+.ml-a32 .d32 .lg{display:block; width:18px; height:18px; border-radius:5px; background:rgba(255,255,255,.28); margin-bottom:14px}
+.ml-a32 .d32 .side i{display:block; height:5px; border-radius:3px; background:rgba(255,255,255,.16); margin-bottom:8px}
+.ml-a32 .d32 .main2{flex:1; padding:14px 13px; transition:padding .5s}
+.ml-a32 .d32 .main2 i{display:block; height:6px; border-radius:3px; background:rgba(255,255,255,.1); margin-bottom:10px}
+.ml-a32 .d32 .main2 i:nth-child(2){width:76%}
+.ml-a32 .d32 .main2 i:nth-child(3){width:52%}
+.ml-a32 .d32 .toggle2{position:absolute; left:52px; top:50%; margin-top:-11px; width:22px; height:22px; border-radius:50%;
+    background:#242424; border:1px solid rgba(255,255,255,.24); display:grid; place-items:center; color:#ddd; padding:0;
+    transition:left .5s var(--spring), transform .4s var(--spring)}
+.ml-a32 .d32 .toggle2 svg{width:11px; height:11px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.ml-a32 .d32 .app2.fold .toggle2{left:16px; transform:translateX(-50%) rotate(180deg); margin-left:7px}

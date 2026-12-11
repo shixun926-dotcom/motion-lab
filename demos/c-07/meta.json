@@ -1,0 +1,17 @@
+{
+  "no": "07",
+  "group": "c",
+  "title": "倾斜滑块",
+  "desc": [
+    "轨道带 9 度倾角，气泡跟随旋钮",
+    "旋钮推到满格时读数刷新"
+  ],
+  "states": [
+    "50",
+    "100"
+  ],
+  "act": "第三幕 · 系统",
+  "ghost": "斜",
+  "icon": "<path d=\"M3.6 16.4 20.4 7.6\"/><circle cx=\"11\" cy=\"13\" r=\"2.6\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "c-07"
+}

@@ -1,0 +1,22 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a33 .d33 .mv{display:flex; align-items:center; gap:12px; padding:10px 14px 10px 10px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:#121212; cursor:pointer; width:236px}
+.ml-a33 .d33 .art2{width:44px; height:44px; border-radius:8px; background:radial-gradient(circle at 35% 30%,#4a4f57,#1c1f24); display:grid; place-items:center; transition:transform .9s var(--ease)}
+.ml-a33 .d33 .art2 span{width:12px; height:12px; border-radius:50%; background:#0b0b0b; border:1px solid rgba(255,255,255,.35)}
+.ml-a33 .d33 .mv.go .art2{transform:rotate(360deg)}
+.ml-a33 .d33 .meta2{flex:1; overflow:hidden}
+.ml-a33 .d33 .ti{position:relative; height:15px; overflow:hidden}
+.ml-a33 .d33 .ti b{display:block; font:600 12px/16px var(--sans); color:#ededed; letter-spacing:.02em; transition:transform .5s var(--ease), opacity .35s}
+.ml-a33 .d33 .ti b:nth-child(2){position:absolute; left:0; top:0; transform:translateY(115%); opacity:0}
+.ml-a33 .d33 .mv.go .ti b:nth-child(1){transform:translateY(-115%); opacity:0}
+.ml-a33 .d33 .mv.go .ti b:nth-child(2){transform:none; opacity:1}
+.ml-a33 .d33 .sub{display:block; margin-top:5px; font-size:9.5px; color:#7a7a7a; letter-spacing:.05em}
+.ml-a33 .d33 .skip{color:#8f8f8f; transition:color .3s, transform .4s var(--spring)}
+.ml-a33 .d33 .skip svg{width:15px; height:15px; fill:currentColor; stroke:currentColor; stroke-width:1.2; stroke-linecap:round}
+.ml-a33 .d33 .mv:hover .skip{color:#fff}

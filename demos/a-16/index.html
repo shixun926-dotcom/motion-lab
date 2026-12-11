@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>16 · 展开全文 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a16" data-demo-root>
+<div class="demo d16"><div class="art">
+    <p class="body">把长文收起时只保留三行，展开时高度用缓动过渡，避免内容突然跳动。段落之间的行高保持固定，折叠边缘用底部渐变做柔化处理，读起来不会有被切断的突兀感。</p>
+    <div class="more"><span>展开全文</span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

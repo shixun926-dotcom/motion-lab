@@ -1,0 +1,17 @@
+{
+  "no": "18",
+  "group": "b",
+  "title": "拉伸开关",
+  "desc": [
+    "轨道先被拉长再释放",
+    "旋钮借惯量滑向另一端"
+  ],
+  "states": [
+    "开启",
+    "关闭"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "拉",
+  "icon": "<rect x=\"2\" y=\"8\" width=\"20\" height=\"8\" rx=\"4\"/><circle cx=\"17\" cy=\"12\" r=\"2.6\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-18"
+}

@@ -1,0 +1,17 @@
+{
+  "no": "25",
+  "group": "b",
+  "title": "粘滞标签栏",
+  "desc": [
+    "选中胶囊带着粘性滑过",
+    "图标在明暗底上自动反色"
+  ],
+  "states": [
+    "首页",
+    "搜索"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "粘",
+  "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"10\" rx=\"5\"/><circle cx=\"7\" cy=\"12\" r=\"1.9\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\"/><circle cx=\"17\" cy=\"12\" r=\"1.4\"/>",
+  "dir": "b-25"
+}

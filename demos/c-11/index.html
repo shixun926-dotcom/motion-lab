@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>11 · 加入购物车 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c11" data-demo-root>
+<div class="demo c11">
+    <div class="thumb"></div>
+    <div class="bag">
+      <svg viewBox="0 0 24 24"><path d="M5.6 8h12.8l-1.2 12H6.8z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/></svg>
+      <b class="bdg">1</b>
+    </div>
+  </div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

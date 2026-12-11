@@ -1,0 +1,20 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c04 .c04{width:196px;height:128px;display:grid;place-items:center}
+.ml-c04 .c04 .chat{position:relative;width:172px;height:96px;cursor:pointer}
+.ml-c04 .c04 .bl{position:absolute;left:0;top:8px;display:flex;gap:4px;align-items:center;height:26px;padding:0 11px;border-radius:13px 13px 13px 4px;background:#1e1e1e;border:1px solid rgba(255,255,255,.1)}
+.ml-c04 .c04 .bl i{width:4px;height:4px;border-radius:50%;background:#9a9a9a;animation:ml-c04-typing04 1.05s infinite}
+.ml-c04 .c04 .bl i:nth-child(2){animation-delay:.16s}
+.ml-c04 .c04 .bl i:nth-child(3){animation-delay:.32s}
+@keyframes ml-c04-typing04{}
+.ml-c04 .c04 .br{position:absolute;right:0;bottom:6px;padding:9px 13px;border-radius:13px 13px 4px 13px;background:#f2f2f2;color:#0c0c0c;
+  font-size:11.5px;letter-spacing:.03em;opacity:0;transform:translateY(8px) scale(.9);transform-origin:right bottom;
+  transition:opacity .3s var(--ease),transform .5s var(--spring)}
+.ml-c04 .c04.go .br{opacity:1;transform:none}
+.ml-c04 .c04.go .bl i{animation-play-state:paused;opacity:.75}

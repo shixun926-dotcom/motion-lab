@@ -1,0 +1,17 @@
+{
+  "no": "34",
+  "group": "c",
+  "title": "标签多选",
+  "desc": [
+    "已选项由描边转为实心填充",
+    "两行标签按行互换选中态"
+  ],
+  "states": [
+    "设计 · 动效",
+    "代码 · 三维"
+  ],
+  "act": "第三幕 · 系统",
+  "ghost": "標",
+  "icon": "<rect x=\"3\" y=\"6\" width=\"8\" height=\"5.4\" rx=\"2.7\"/><rect x=\"13\" y=\"6\" width=\"8\" height=\"5.4\" rx=\"2.7\" style=\"opacity:.5\"/><rect x=\"3\" y=\"13.6\" width=\"8\" height=\"5.4\" rx=\"2.7\" style=\"opacity:.5\"/><rect x=\"13\" y=\"13.6\" width=\"8\" height=\"5.4\" rx=\"2.7\"/>",
+  "dir": "c-34"
+}

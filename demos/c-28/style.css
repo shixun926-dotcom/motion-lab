@@ -1,0 +1,19 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c28 .c28{width:150px;height:180px;display:grid;place-items:center}
+.ml-c28 .c28 .ms{display:grid;justify-items:center;gap:2px;cursor:pointer}
+.ml-c28 .c28 .body{position:relative;width:26px;height:44px;border-radius:13px;border:1.4px solid rgba(255,255,255,.55)}
+.ml-c28 .c28 .wh{position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#f4f4f4;
+  animation:ml-c28-wh28 1.6s ease-in-out infinite}
+@keyframes ml-c28-wh28{}
+.ml-c28 .c28 .ch{display:block;width:7px;height:7px;border-right:1.4px solid rgba(255,255,255,.5);border-bottom:1.4px solid rgba(255,255,255,.5);
+  transform:rotate(45deg);animation:ml-c28-ch28 1.6s ease-in-out infinite}
+.ml-c28 .c28 .c2{animation-delay:.18s;margin-top:-4px}
+@keyframes ml-c28-ch28{}
+.ml-c28 .c28.go .wh{animation:none;transform:translateY(20px);opacity:0;transition:transform .6s var(--ease),opacity .6s}

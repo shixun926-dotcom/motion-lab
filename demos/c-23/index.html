@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>23 · 指纹扫描 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-c23" data-demo-root>
+<div class="demo c23"><div class="fp">
+    <svg viewBox="0 0 60 68">
+      <path class="l a" d="M30 6.6c12.6 0 21.4 9 21.4 20.8"/>
+      <path class="l b" d="M8.6 27.4C8.6 15.6 17.4 6.6 30 6.6"/>
+      <path class="l c" d="M15.4 30.4c0-8.4 6.4-14.6 14.6-14.6s14.6 6.2 14.6 14.6"/>
+      <path class="l d" d="M22.4 33c0-4.6 3.4-8 7.6-8s7.6 3.4 7.6 8"/>
+      <path class="l e" d="M27.6 35.4c0-1.6 1.1-2.8 2.4-2.8s2.4 1.2 2.4 2.8"/>
+    </svg>
+    <i class="scan"></i>
+    <span class="lbl">待验证</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

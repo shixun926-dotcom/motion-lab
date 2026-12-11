@@ -1,0 +1,21 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c09 .c09{width:172px;height:126px;display:grid;place-items:center}
+.ml-c09 .c09 .pin{display:grid;justify-items:center;gap:14px;cursor:pointer}
+.ml-c09 .c09 .cells{display:flex;gap:12px}
+.ml-c09 .c09 .cells i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(255,255,255,.34);background:transparent;
+  transition:background .28s var(--ease),border-color .28s,transform .4s var(--spring)}
+.ml-c09 .c09 .cells i:nth-child(1){transition-delay:0s}
+.ml-c09 .c09.go .cells i{background:#f2f2f2;border-color:#f2f2f2;transform:scale(1.06)}
+.ml-c09 .c09.go .cells i:nth-child(1){transition-delay:.02s}
+.ml-c09 .c09.go .cells i:nth-child(2){transition-delay:.14s}
+.ml-c09 .c09.go .cells i:nth-child(3){transition-delay:.26s}
+.ml-c09 .c09.go .cells i:nth-child(4){transition-delay:.38s}
+.ml-c09 .c09 .lbl{font-size:10px;color:#7c7c7c;letter-spacing:.09em;transition:color .3s}
+.ml-c09 .c09.go .lbl{color:#e8e8e8}

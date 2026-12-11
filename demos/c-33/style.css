@@ -1,0 +1,21 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c33 .c33{width:196px;height:150px;display:grid;justify-items:center;place-items:center;gap:14px}
+.ml-c33 .c33 .av{display:grid;justify-items:center;gap:14px;cursor:pointer}
+.ml-c33 .c33 .line{display:flex;align-items:center}
+.ml-c33 .c33 .line i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#242424;border:1.5px solid #35549b;
+  font:500 10px/1 var(--mono);color:#c7c7c7;font-style:normal;margin-left:-9px;
+  transition:margin .55s var(--spring),transform .55s var(--spring),background .4s}
+.ml-c33 .c33 .line i:first-child{margin-left:0}
+.ml-c33 .c33 .more{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#f4f4f4;color:#0a0a0a;
+  font:500 9.5px/1 var(--mono);margin-left:-9px;transition:margin .55s var(--spring),transform .5s var(--spring)}
+.ml-c33 .c33.go .line i{margin-left:-1px}
+.ml-c33 .c33.go .more{margin-left:-1px;transform:scale(1.08)}
+.ml-c33 .c33 .lbl{font-size:9.5px;color:#7c7c7c;letter-spacing:.1em;transition:color .3s}
+.ml-c33 .c33.go .lbl{color:#e8e8e8}

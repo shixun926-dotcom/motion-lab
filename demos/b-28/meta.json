@@ -1,0 +1,17 @@
+{
+  "no": "28",
+  "group": "b",
+  "title": "条形渐隐",
+  "desc": [
+    "三根条体依次退到暗处",
+    "复现时按反向顺序点亮"
+  ],
+  "states": [
+    "显现",
+    "隐去"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "隐",
+  "icon": "<rect x=\"5\" y=\"4\" width=\"3.4\" height=\"16\" rx=\"1.7\" style=\"fill:currentColor;stroke:none\"/><rect x=\"10.3\" y=\"4\" width=\"3.4\" height=\"16\" rx=\"1.7\" style=\"fill:currentColor;stroke:none\" opacity=\".65\"/><rect x=\"15.6\" y=\"4\" width=\"3.4\" height=\"16\" rx=\"1.7\" style=\"fill:currentColor;stroke:none\" opacity=\".35\"/>",
+  "dir": "b-28"
+}

@@ -1,0 +1,34 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-a01 .follow{--w:100px; --w-on:118px; --g:12px; --fs:14.5px;
+    position:relative; display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    width:var(--w); height:44px; border-radius:999px; border:1px solid transparent;
+    background:#f1f1f1; color:#080808;
+    font:600 var(--fs)/1 var(--sans); letter-spacing:.01em;
+    cursor:pointer; outline:none; -webkit-tap-highlight-color:transparent;
+    transition:width .58s var(--spring), background-color .45s var(--ease), color .32s var(--ease),
+      border-color .45s var(--ease), transform .26s var(--spring), box-shadow .5s var(--ease);
+    box-shadow:0 12px 26px -16px rgba(255,255,255,.45);}
+.ml-a01 .follow:hover{transform:translateY(-1px); box-shadow:0 16px 32px -16px rgba(255,255,255,.55)}
+.ml-a01 .follow.press{transform:scale(.955); box-shadow:0 6px 14px -12px rgba(255,255,255,.35)}
+.ml-a01 .follow[aria-pressed="true"]{width:var(--w-on); background:linear-gradient(180deg,#242424,#1a1a1a); color:#f5f5f5; border-color:rgba(255,255,255,.42); box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 14px 30px -20px #000}
+.ml-a01 .follow:focus-visible{box-shadow:0 0 0 3px rgba(255,255,255,.28)}
+.ml-a01 .glyph{position:relative; width:var(--g); height:var(--g); flex:0 0 var(--g)}
+.ml-a01 .glyph svg{position:absolute; inset:0; width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; transition:transform .5s var(--spring), opacity .28s var(--ease)}
+.ml-a01 .glyph .ick{stroke-dasharray:15; stroke-dashoffset:15; opacity:0; transform:scale(.55) rotate(-12deg)}
+.ml-a01 .follow[aria-pressed="true"] .glyph .pls{opacity:0; transform:rotate(90deg) scale(.55)}
+.ml-a01 .follow[aria-pressed="true"] .glyph .ick{opacity:1; transform:none; stroke-dashoffset:0; transition:stroke-dashoffset .5s var(--ease) .08s, opacity .25s var(--ease), transform .45s var(--spring)}
+.ml-a01 .cap{position:relative; display:grid; overflow:hidden; height:1em; line-height:1}
+.ml-a01 .cap > span{grid-area:1/1; white-space:nowrap; transition:transform .46s var(--ease), opacity .3s var(--ease)}
+.ml-a01 .cap .on{transform:translateY(115%); opacity:0}
+.ml-a01 .follow[aria-pressed="true"] .cap .off{transform:translateY(-115%); opacity:0}
+.ml-a01 .follow[aria-pressed="true"] .cap .on{transform:none; opacity:1}
+.ml-a01 .ripple{position:absolute; inset:-1px; border-radius:999px; pointer-events:none; border:1px solid rgba(255,255,255,.75); opacity:0}
+.ml-a01 .follow.ping .ripple{animation:ml-a01-ping .72s var(--ease)}
+@keyframes ml-a01-ping{}

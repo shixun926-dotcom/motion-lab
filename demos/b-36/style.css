@@ -1,0 +1,18 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-b36 .e36{width:152px;height:56px;display:grid;place-items:center}
+.ml-b36 .e36 .pl{position:relative;width:134px;height:40px;border-radius:20px;background:#f2f2f2;color:#0a0a0a;display:flex;align-items:center;justify-content:center;gap:7px;overflow:hidden;cursor:pointer}
+.ml-b36 .e36 .pl .tx{font-size:11px;font-weight:600;letter-spacing:.1em;transition:opacity .3s, transform .4s var(--spring)}
+.ml-b36 .e36 .pl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;transition:transform .72s var(--ease), opacity .45s}
+.ml-b36 .e36.go .pl svg{transform:translate(58px,-30px) rotate(14deg) scale(.92);opacity:0}
+.ml-b36 .e36 .pl .ck{position:absolute;display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(110%);transition:.45s var(--spring)}
+.ml-b36 .e36 .pl .ck svg{width:13px;height:13px;stroke-width:2.2;transition:none}
+.ml-b36 .e36.go .pl .ck{opacity:1;transform:none}
+.ml-b36 .e36.go .pl .tx{opacity:0;transform:translateY(-120%)}
+.ml-b36 .e36.go .pl .ck svg{transform:none; opacity:1}

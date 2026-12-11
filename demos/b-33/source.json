@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e33\"><div class=\"ik\"><div class=\"ink\"></div><div class=\"dr\"></div></div></div>",
+  "css": ".ml-b33 .e33{width:180px;height:66px;display:grid;place-items:center}\n.ml-b33 .e33 .ik{position:relative;width:150px;height:38px;border-radius:19px;background:#171717;border:1px solid rgba(255,255,255,.12);overflow:hidden;cursor:pointer}\n.ml-b33 .e33 .ink{position:absolute;left:4px;top:4px;width:30px;height:30px;border-radius:50%;background:#f2f2f2;transition:width .72s var(--spring), border-radius .6s, background .5s}\n.ml-b33 .e33.go .ink{width:142px;border-radius:15px;background:#ececec}\n.ml-b33 .e33 .dr{position:absolute;left:13px;top:15px;width:8px;height:8px;border-radius:50%;background:#f2f2f2;opacity:.9;transition:transform .6s var(--ease), opacity .4s}\n.ml-b33 .e33.go .dr{transform:translateX(120px) scale(.4);opacity:0}",
+  "js": "mount(root, ui){\r\n    const set = i => { root.classList.toggle('go', !!i); ui.set(i); };\r\n    root.querySelector('.ik').addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

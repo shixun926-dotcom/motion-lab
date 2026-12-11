@@ -1,0 +1,17 @@
+{
+  "no": "21",
+  "group": "a",
+  "title": "翻面开关",
+  "desc": [
+    "滑块挤压后滑过",
+    "底色与描边互换"
+  ],
+  "states": [
+    "关",
+    "开"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "开",
+  "icon": "<rect x=\"3.6\" y=\"9\" width=\"16.8\" height=\"6.8\" rx=\"3.4\"/><circle cx=\"8\" cy=\"12.4\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/>",
+  "dir": "a-21"
+}

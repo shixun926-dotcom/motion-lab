@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo c03\"><div class=\"sh\"></div></div>",
+  "css": ".ml-c03 .c03{width:150px;height:132px;display:grid;place-items:center}\n.ml-c03 .c03 .sh{width:58px;height:58px;background:#f4f4f4;border-radius:17px;cursor:pointer;\n  box-shadow:0 12px 30px -14px rgba(255,255,255,.35);\n  transition:border-radius .68s var(--spring),transform .68s var(--spring)}\n.ml-c03 .c03.go .sh{border-radius:50%;transform:rotate(45deg) scale(.88)}",
+  "js": "mount(root, ui){\r\n    const set = i => { root.classList.toggle('go', !!i); ui.set(i); };\r\n    root.querySelector('.sh').addEventListener('click', () => set(root.classList.contains('go') ? 0 : 1));\r\n    root.__state = set;\r\n  }"
+}

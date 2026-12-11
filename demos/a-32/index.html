@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>32 · 侧栏收起 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a32" data-demo-root>
+<div class="demo d32"><div class="app2">
+    <div class="side"><span class="lg"></span><i></i><i></i></div>
+    <div class="main2"><i></i><i></i><i></i></div>
+    <button class="toggle2"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

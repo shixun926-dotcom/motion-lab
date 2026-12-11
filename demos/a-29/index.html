@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>29 · 线性加载 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a29" data-demo-root>
+<div class="demo d29"><div class="prog">
+    <div class="pt"><span>加载中</span><b class="pct">0%</b></div>
+    <div class="track"><i></i></div>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

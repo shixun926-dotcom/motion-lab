@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>36 · 取色器 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-a36" data-demo-root>
+<div class="demo d36"><div class="picker">
+    <div class="chip"></div>
+    <div class="sws"><i data-c="#f4f4f4"></i><i data-c="#ff7a6b"></i><i data-c="#7d9bff"></i><i data-c="#8ee6a8"></i></div>
+    <span class="hex">#F4F4F4</span>
+  </div></div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

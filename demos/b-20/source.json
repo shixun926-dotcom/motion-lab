@@ -1,0 +1,5 @@
+{
+  "html": "<div class=\"demo e20\"><div class=\"pbs\"><i></i><i></i><i></i><i></i><i></i></div><div class=\"n\">5 / 5</div></div>",
+  "css": ".ml-b20 .e20{width:196px;height:98px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px}\n.ml-b20 .e20 .pbs{display:flex;gap:9px}\n.ml-b20 .e20 .pbs i{width:26px;height:20px;border-radius:50%;background:#3a3a3a;cursor:pointer;transition:transform .45s var(--spring), background .35s}\n.ml-b20 .e20 .pbs i.on{background:#f2f2f2;transform:scale(1.12)}\n.ml-b20 .e20 .n{font:500 10px/1 var(--mono);letter-spacing:.18em;color:#7a7a7a}",
+  "js": "mount(root, ui){\r\n    const pbs = [...root.querySelectorAll('.pbs i')], n = root.querySelector('.n');\r\n    const set = k => {\r\n      pbs.forEach((p, i) => {\r\n        p.classList.toggle('on', i < k);\r\n        if(i < k){ p.style.transform = 'scale(1)'; void p.offsetWidth; }\r\n      });\r\n      n.textContent = k + ' / 5';\r\n      ui.set(k === 5 ? 0 : 1);\r\n      ui.status(k + ' / 5 颗');\r\n    };\r\n    pbs.forEach((p, i) => p.addEventListener('click', () => set(i + 1)));\r\n    set(5);\r\n    root.__state = i => set(i ? 3 : 5);\r\n  }"
+}

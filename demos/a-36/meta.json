@@ -1,0 +1,17 @@
+{
+  "no": "36",
+  "group": "a",
+  "title": "取色器",
+  "desc": [
+    "色块被吸入圆环",
+    "十六进制文案滑动"
+  ],
+  "states": [
+    "未取色",
+    "已取色"
+  ],
+  "act": "第三幕 · 光",
+  "ghost": "色",
+  "icon": "<circle cx=\"7.4\" cy=\"9\" r=\"2.6\"/><circle cx=\"12\" cy=\"9\" r=\"2.6\" opacity=\".6\"/><circle cx=\"16.6\" cy=\"9\" r=\"2.6\" opacity=\".35\"/><rect x=\"7.6\" y=\"14\" width=\"8.8\" height=\"6.4\" rx=\"1.6\" fill=\"currentColor\" stroke=\"none\" opacity=\".28\"/>",
+  "dir": "a-36"
+}

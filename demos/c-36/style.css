@@ -1,0 +1,16 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c36 .c36{width:200px;height:160px;display:grid;place-items:center}
+.ml-c36 .c36 .inf{width:150px;height:112px;cursor:pointer}
+.ml-c36 .c36 svg{width:100%;height:100%;fill:none;stroke-linecap:round}
+.ml-c36 .c36 .base{stroke:rgba(255,255,255,.2);stroke-width:2.4}
+.ml-c36 .c36 .flow{stroke:#fbfbfb;stroke-width:2.4;stroke-dasharray:14 132;stroke-dashoffset:0;opacity:0;
+  filter:drop-shadow(0 0 6px rgba(255,255,255,.55));transition:opacity .3s}
+.ml-c36 .c36.go .flow{opacity:1;animation:ml-c36-inf36 1.5s linear infinite}
+@keyframes ml-c36-inf36{}

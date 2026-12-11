@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>14 · 下载进度环 — motion-lab</title>
+<style>
+  :root{ --bg:#080808; --fg:#ededed }
+  html,body{height:100%}
+  body{margin:0; display:grid; place-items:center; background:var(--bg); color:var(--fg);
+    font-family:var(--sans); -webkit-font-smoothing:antialiased}
+  .ml-scope{display:contents}
+</style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="ml-scope ml-b14" data-demo-root>
+<div class="demo e14">
+    <svg class="ring" viewBox="0 0 120 120"><circle class="bgc" cx="60" cy="60" r="54"/><circle class="fgc" cx="60" cy="60" r="54"/></svg>
+    <div class="mid">
+      <span class="ar"><svg viewBox="0 0 12 12"><path d="M6 2.4v7M3.2 6.8 6 9.6 8.8 6.8"/></svg></span>
+      <span class="p">0%</span>
+      <span class="t">下载</span>
+    </div>
+  </div>
+</div>
+<script type="module" src="index.mjs"></script>
+</body>
+</html>

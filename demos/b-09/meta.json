@@ -1,0 +1,17 @@
+{
+  "no": "09",
+  "group": "b",
+  "title": "蠕虫指示点",
+  "desc": [
+    "指示器伸长后爬向下一格",
+    "尾部滞后于头部收拢"
+  ],
+  "states": [
+    "第 1 点",
+    "第 2 点"
+  ],
+  "act": "第二幕 · 质",
+  "ghost": "点",
+  "icon": "<circle cx=\"5\" cy=\"12\" r=\"1.7\"/><circle cx=\"10\" cy=\"12\" r=\"1.5\"/><ellipse cx=\"16.4\" cy=\"12\" rx=\"3.6\" ry=\"2.2\" style=\"fill:currentColor;stroke:none\"/>",
+  "dir": "b-09"
+}

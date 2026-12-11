@@ -1,0 +1,20 @@
+:root{
+  --sans:"Inter","PingFang SC","HarmonyOS Sans","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+  --spring:cubic-bezier(.34,1.42,.56,1);
+  --spring-soft:cubic-bezier(.3,1.2,.5,1);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+.ml-c24 .c24{width:200px;height:160px;display:grid;place-items:center}
+.ml-c24 .c24 .cl{display:grid;justify-items:center;gap:12px;cursor:pointer}
+.ml-c24 .c24 svg{width:74px;height:52px;fill:none;stroke:#f0f0f0;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .7s var(--spring),opacity .4s}
+.ml-c24 .c24 .ar{transition:transform .7s var(--spring),opacity .45s}
+.ml-c24 .c24 .bar{position:relative;width:120px;height:2px;border-radius:1px;background:rgba(255,255,255,.16)}
+.ml-c24 .c24 .fl{position:absolute;left:0;top:0;height:2px;width:5%;border-radius:1px;background:#f4f4f4;transition:width 1s cubic-bezier(.35,.05,.25,1)}
+.ml-c24 .c24 .pct{font:500 9.5px/1 var(--mono);color:#8a8a8a;letter-spacing:.06em;transition:color .3s}
+.ml-c24 .c24.go svg{transform:translateY(-4px)}
+.ml-c24 .c24.go .ar{opacity:0;transform:translateY(-9px)}
+.ml-c24 .c24.go .fl{width:100%}
+.ml-c24 .c24.go .pct{color:#efefef}

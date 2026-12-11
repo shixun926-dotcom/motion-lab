@@ -1,0 +1,16 @@
+{
+  "name": "motion-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "108 组原生 HTML/CSS/JS 交互动效，零依赖",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "cover": "node scripts/cover.mjs",
+    "readme": "node tools/gen-readme.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}
