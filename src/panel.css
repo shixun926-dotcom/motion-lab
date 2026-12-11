@@ -64,10 +64,22 @@
 .sd-body pre .kw{color:#c39ac9}
 
 /* 嵌入模式：iframe 内收窄留白，避免出现双滚动条 */
-html[data-embed] .gw{min-height:auto; padding:20px 18px 30px; justify-content:flex-start}
-html[data-embed] .dw{min-height:auto; padding:16px 14px}
+html[data-embed] .gw{min-height:100svh; padding:20px 18px 26px; justify-content:center}
+html[data-embed] .dw{min-height:100svh; padding:16px 14px}
 html[data-embed] .stage{min-height:clamp(420px,72svh,640px)}
 html[data-embed] .hint{display:none}
+/* 嵌入时按 9 列铺排，36 格刚好四行装下，避免宿主页里再滚一层 */
+html[data-embed] .grid{grid-template-columns:repeat(9,minmax(0,1fr))}
+@media (max-width:1040px){html[data-embed] .grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:768px){html[data-embed] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){html[data-embed] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){html[data-embed] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 嵌入时按 9 列铺排，36 格刚好四行装下，避免宿主页里再滚一层 */
+html[data-embed] .grid{grid-template-columns:repeat(9,minmax(0,1fr))}
+@media (max-width:1040px){html[data-embed] .grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:768px){html[data-embed] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){html[data-embed] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){html[data-embed] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 html[data-embed] .src-drawer{max-height:72svh}
 
 @media (max-width:860px){
@@ -85,4 +97,10 @@ html[data-embed] .src-drawer{max-height:72svh}
   .ghead{flex-direction:column; align-items:flex-start; gap:14px}
   .gmeta{text-align:left}
   .gmeta span{margin-top:6px}
+
+  /* 窄屏下三个分类标签和卡片标题都容易被挤断行 */
+  .tabs{gap:16px}
+  .tabs button{white-space:nowrap}
+  .tabs button b{font-size:11.5px}
+  .card .cap-t{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 }
